@@ -1,0 +1,1 @@
+A simple timer app that displays current date and time.
